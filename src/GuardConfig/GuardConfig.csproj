@@ -1,0 +1,31 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFrameworks>net8.0;net10.0</TargetFrameworks>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    
+    <!-- NuGet Package Metadata -->
+    <PackageId>GuardConfig</PackageId>
+    <Version>1.0.0</Version>
+    <Authors>ajaykuwarbi</Authors>
+    <Description>Fail-fast configuration validation with startup diagnostic reports for ASP.NET Core. Prevents unpredictable runtime crashes by enforcing strict startup configuration checks.</Description>
+    <PackageLicenseExpression>MIT</PackageLicenseExpression>
+    <PackageProjectUrl>https://github.com/ajaykuwarbi/GuardConfig</PackageProjectUrl>
+    <RepositoryUrl>https://github.com/ajaykuwarbi/GuardConfig</RepositoryUrl>
+    <RepositoryType>git</RepositoryType>
+    <PackageTags>aspnetcore;configuration;validation;fail-fast;startup;options-pattern;dotnet;guard</PackageTags>
+    <PackageReadmeFile>README.md</PackageReadmeFile>
+    <GenerateDocumentationFile>true</GenerateDocumentationFile>
+    <Deterministic>true</Deterministic>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <FrameworkReference Include="Microsoft.AspNetCore.App" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <None Include="../../README.md" Pack="true" PackagePath="/" />
+  </ItemGroup>
+
+</Project>

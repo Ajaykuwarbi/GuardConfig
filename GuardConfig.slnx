@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/GuardConfig/GuardConfig.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/GuardConfig.Tests/GuardConfig.Tests.csproj" />
+  </Folder>
+</Solution>
